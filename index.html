@@ -1,242 +1,53 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Matheus Ramos — IT, Web, SEO & Automation Projects</title>
-  <meta name="description" content="Portfolio of Matheus Ramos, an IT student in Perth, showcasing practical web development, APIs, SEO and Python automation projects.">
-  <link rel="canonical" href="https://math2034.github.io/Ramos-Portfolio/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Matheus Ramos — IT, Web, SEO & Automation Projects">
-  <meta property="og:description" content="Projetos práticos de desenvolvimento web, APIs, SEO e automação em Python.">
-  <meta property="og:url" content="https://math2034.github.io/Ramos-Portfolio/">
-  <meta property="og:image" content="https://math2034.github.io/Ramos-Portfolio/photo.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Matheus Ramos — IT, Web, SEO & Automation Projects">
-  <meta name="twitter:description" content="Projetos práticos de desenvolvimento web, APIs, SEO e automação em Python.">
-  <meta name="twitter:image" content="https://math2034.github.io/Ramos-Portfolio/photo.jpg">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      background: #0f0f0f;
-      color: #d4d4d4;
-      font-family: 'Inter', sans-serif;
-      font-size: 15px;
-      line-height: 1.7;
-      padding: 60px 24px;
-      max-width: 680px;
-      margin: 0 auto;
-    }
-
-    a { color: #7fffb2; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-
-    header { margin-bottom: 56px; }
-
-    header img {
-      width: 300px;
-      height: 300px;
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: center top;
-      margin-bottom: 20px;
-      display: block;
-      border: 2px solid #1e1e1e;
-    }
-
-    .photo-fallback {
-      width: 120px; height: 120px;
-      border-radius: 50%;
-      background: #1e1e1e;
-      margin-bottom: 20px;
-      align-items: center;
-      justify-content: center;
-      font-size: 40px;
-      display: none;
-    }
-
-    header h1 {
-      font-size: 24px;
-      font-weight: 600;
-      color: #f0f0f0;
-      margin-bottom: 6px;
-    }
-
-    header p {
-      color: #666;
-      font-size: 14px;
-      margin-bottom: 20px;
-    }
-
-    .links { display: flex; gap: 20px; font-size: 14px; }
-
-    section { margin-bottom: 52px; }
-
-    h2 {
-      font-size: 12px;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: #444;
-      margin-bottom: 20px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid #1e1e1e;
-    }
-
-    .about p { color: #888; font-size: 14px; margin-bottom: 12px; }
-    .about p:last-child { margin-bottom: 0; }
-
-    .project {
-      margin-bottom: 28px;
-      padding-bottom: 28px;
-      border-bottom: 1px solid #1a1a1a;
-    }
-    .project:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
-
-    .project-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      margin-bottom: 6px;
-      gap: 12px;
-    }
-
-    .project-links { display: flex; gap: 10px; align-items: baseline; }
-
-    .project-name { font-size: 15px; font-weight: 500; color: #f0f0f0; }
-
-    .project-link { font-size: 12px; color: #444; white-space: nowrap; flex-shrink: 0; }
-    .project-link:hover { color: #7fffb2; text-decoration: none; }
-
-    .project-stack { font-size: 12px; color: #555; margin-bottom: 8px; }
-    .project-desc { font-size: 14px; color: #888; }
-
-    .contact p { font-size: 14px; color: #888; margin-bottom: 16px; }
-
-    footer { margin-top: 72px; font-size: 12px; color: #333; }
-
-    @media (max-width: 480px) {
-      .project-header { align-items: flex-start; flex-direction: column; gap: 4px; }
-    }
-  </style>
-</head>
-<body>
-
-  <header>
-    <!-- Add your photo: place photo.jpg in the same folder as this file -->
-    <img src="photo.jpg" alt="Matheus Ramos" id="photo" width="300" height="300" />
-    <div class="photo-fallback" id="fallback">👤</div>
-
-    <h1>Matheus Ramos</h1>
-    <p>IT student · Web, SEO & automation projects · Perth, WA · Open to work</p>
-
-    <div class="links">
-      <a href="mailto:mathfonseca2004@gmail.com">Email</a>
-      <a href="https://github.com/Math2034" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="https://linkedin.com/in/matheus-ramos-92356a303" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    </div>
-  </header>
-
-  <section class="about">
-    <h2>About</h2>
-    <p>I'm a web development student at North Metropolitan TAFE in Perth. I build things to solve real problems, not just to complete assignments.</p>
-    <p>Currently looking for casual, part-time, or freelance opportunities where I can keep learning and actually contribute.</p>
-  </section>
-
-  <section>
-    <h2>Projects</h2>
-
-    <div class="project">
-      <div class="project-header">
-        <span class="project-name">VOID Event Landing Page</span>
-        <span class="project-links">
-          <a href="https://math2034.github.io/VOID/" target="_blank" rel="noopener noreferrer" class="project-link">demo ↗</a>
-          <a href="https://github.com/Math2034/VOID" target="_blank" rel="noopener noreferrer" class="project-link">github →</a>
-        </span>
-      </div>
-      <div class="project-stack">HTML · CSS · JavaScript · UX/CRO</div>
-      <div class="project-desc">A fictional Perth event concept focused on conversion: countdown logic, ticket tiers, scarcity messaging and responsive presentation. Demonstrates how interface decisions support a user action.</div>
-    </div>
-
-    <div class="project">
-      <div class="project-header">
-        <span class="project-name">Nocture Night Club</span>
-        <span class="project-links">
-          <a href="https://math2034.github.io/Nocture/" target="_blank" rel="noopener noreferrer" class="project-link">demo ↗</a>
-          <a href="https://github.com/Math2034/Nocture" target="_blank" rel="noopener noreferrer" class="project-link">github →</a>
-        </span>
-      </div>
-      <div class="project-stack">HTML · CSS · JavaScript · Formspree · GitHub Pages</div>
-      <div class="project-desc">A fictional nightlife landing page with responsive layout, animated navigation, gallery, event-oriented content and a contact flow. Recently audited for SEO, accessibility and interaction reliability.</div>
-    </div>
-
-    <div class="project">
-      <div class="project-header">
-        <span class="project-name">Inspots Landing Page</span>
-        <span class="project-links">
-          <a href="https://inspots-lgp-aivl-i5pewuuo3-math2034s-projects.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">demo ↗</a>
-          <a href="https://github.com/Math2034/inspots_lgp" target="_blank" rel="noopener noreferrer" class="project-link">github →</a>
-        </span>
-      </div>
-      <div class="project-stack">HTML · CSS · JavaScript</div>
-      <div class="project-desc">A redesign of a landing page I first built in high school. Rebuilt with better layout, improved responsiveness, and cleaner code. Good example of how much can change in a year.</div>
-    </div>
-
-    <div class="project">
-      <div class="project-header">
-        <span class="project-name">Price Watcher</span>
-        <span class="project-links">
-          <a href="https://github.com/Math2034/Price-Watcher" target="_blank" rel="noopener noreferrer" class="project-link">github →</a>
-        </span>
-      </div>
-      <div class="project-stack">Python · Web Scraping · Email Automation</div>
-      <div class="project-desc">Monitors a product page and sends you an email when the price drops. Built because I was tired of checking manually.</div>
-    </div>
-
-    <div class="project">
-      <div class="project-header">
-        <span class="project-name">Crypto Tracker</span>
-        <span class="project-links">
-          <a href="https://cryptotracker-three-livid.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">demo ↗</a>
-          <a href="https://github.com/Math2034/crypto-tracker" target="_blank" rel="noopener noreferrer" class="project-link">github →</a>
-        </span>
-      </div>
-      <div class="project-stack">React.js · REST API · JavaScript</div>
-      <div class="project-desc">Live crypto price tracker pulling real-time data from a public API. My first real React project, where hooks and components finally clicked.</div>
-    </div>
-
-    <div class="project">
-      <div class="project-header">
-        <span class="project-name">Habit Tracker</span>
-        <span class="project-links">
-          <a href="https://math2034.github.io/Habit-Tracker/" target="_blank" rel="noopener noreferrer" class="project-link">demo ↗</a>
-          <a href="https://github.com/Math2034/Habit-Tracker" target="_blank" rel="noopener noreferrer" class="project-link">github →</a>
-        </span>
-      </div>
-      <div class="project-stack">HTML · CSS · Vanilla JavaScript</div>
-      <div class="project-desc">Simple habit tracking app, no libraries. Built to understand the fundamentals without relying on frameworks to do the work.</div>
-    </div>
-
-  </section>
-
-  <section class="contact">
-    <h2>Contact</h2>
-    <p>Available for freelance work, casual roles, or just a conversation. Best way to reach me is by email.</p>
-    <a href="mailto:mathfonseca2004@gmail.com">mathfonseca2004@gmail.com</a>
-  </section>
-
-  <footer>© 2026 Matheus Ramos</footer>
-
-  <script>
-    const photo = document.getElementById('photo');
-    const fallback = document.getElementById('fallback');
-    photo.onerror = () => {
-      photo.style.display = 'none';
-      fallback.style.display = 'flex';
-    };
-  </script>
-
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matheus Ramos | Web development portfolio</title>
+<meta name="description" content="Web development, WordPress and automation projects by Matheus Ramos in Perth.">
+<link rel="stylesheet" href="portfolio.css">
+<link rel="canonical" href="https://math2034.github.io/Ramos-Portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Matheus Ramos | Web development portfolio">
+<meta property="og:description" content="WordPress, web and automation projects by Matheus Ramos.">
+<meta property="og:url" content="https://math2034.github.io/Ramos-Portfolio/">
+<meta property="og:image" content="https://math2034.github.io/Ramos-Portfolio/photo.jpg">
+</head><body>
+<a class="skip" href="#main">Skip to content</a><header><div class="wrap header-row">
+<a class="brand" href="#top">Matheus Ramos</a>
+<nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="main"><section class="hero" id="top"><div class="wrap hero-grid">
+<div><p class="kicker">Web development · Perth</p><h1>Matheus Ramos Fonseca</h1>
+<p class="lede">Junior web developer building WordPress themes, responsive interfaces and small automation tools.</p>
+<div class="actions"><a class="button" href="#work">Explore selected work</a><a href="#contact">Get in touch</a></div></div>
+<figure class="portrait"><img id="photo" src="photo.jpg" alt="Matheus Ramos Fonseca" width="300" height="375"><figcaption>Matheus Ramos · Perth, WA</figcaption></figure>
+</div></section>
+<section class="content" id="work"><div class="wrap">
+<div class="section-title"><p class="kicker">Selected work</p><h2>Web and automation projects</h2></div>
+<div class="project-list">
+<article class="case"><div><p class="kicker">Academic project · PHP and WordPress</p><h3>Georges Garden Centre</h3></div>
+<div><p>Adapted a garden-centre prototype into an editable WordPress theme with a product post type, category filtering and Contact Form 7 integration. Checked the theme on two local installations.</p></div></article>
+<article class="case"><div><p class="kicker">Group academic project · PHP and WordPress</p><h3>Student Success Hub</h3></div>
+<div><p>Contributed to a team theme with editable service guides, a service directory and search. Academic work, not an official TAFE product.</p></div></article>
+<article class="case"><div><p class="kicker">HTML · CSS · JavaScript · UX/CRO</p><h3>VOID Event Landing Page</h3></div><div><p>A fictional Perth event concept focused on conversion: countdown logic, ticket tiers, scarcity messaging and responsive presentation. Demonstrates how interface decisions support a user action.</p><div class="project-links"><a href="https://math2034.github.io/VOID/">demo ↗</a><a href="https://github.com/Math2034/VOID">github →</a></div></div></article>
+<article class="case"><div><p class="kicker">HTML · CSS · JavaScript · Formspree · GitHub Pages</p><h3>Nocture Night Club</h3></div><div><p>A fictional nightlife landing page with responsive layout, animated navigation, gallery, event-oriented content and a contact flow. Recently audited for SEO, accessibility and interaction reliability.</p><div class="project-links"><a href="https://math2034.github.io/Nocture/">demo ↗</a><a href="https://github.com/Math2034/Nocture">github →</a></div></div></article>
+<article class="case"><div><p class="kicker">HTML · CSS · JavaScript</p><h3>Inspots Landing Page</h3></div><div><p>A redesign of a landing page I first built in high school. Rebuilt with better layout, improved responsiveness, and cleaner code. Good example of how much can change in a year.</p><div class="project-links"><a href="https://inspots-lgp-aivl-i5pewuuo3-math2034s-projects.vercel.app/">demo ↗</a><a href="https://github.com/Math2034/inspots_lgp">github →</a></div></div></article>
+<article class="case"><div><p class="kicker">Python · Web Scraping · Email Automation</p><h3>Price Watcher</h3></div><div><p>Monitors a product page and sends you an email when the price drops. Built because I was tired of checking manually.</p><div class="project-links"><a href="https://github.com/Math2034/Price-Watcher">github →</a></div></div></article>
+<article class="case"><div><p class="kicker">React.js · REST API · JavaScript</p><h3>Crypto Tracker</h3></div><div><p>Live crypto price tracker pulling real-time data from a public API. My first real React project, where hooks and components finally clicked.</p><div class="project-links"><a href="https://cryptotracker-three-livid.vercel.app/">demo ↗</a><a href="https://github.com/Math2034/crypto-tracker">github →</a></div></div></article>
+<article class="case"><div><p class="kicker">HTML · CSS · Vanilla JavaScript</p><h3>Habit Tracker</h3></div><div><p>Simple habit tracking app, no libraries. Built to understand the fundamentals without relying on frameworks to do the work.</p><div class="project-links"><a href="https://math2034.github.io/Habit-Tracker/">demo ↗</a><a href="https://github.com/Math2034/Habit-Tracker">github →</a></div></div></article>
+</div></div></section>
+<section class="content services" id="services"><div class="wrap">
+<div class="section-title"><p class="kicker">Services</p><h2>Scoped web support</h2></div>
+<div class="service-grid">
+<article class="service"><h3>WordPress themes</h3><p>PHP templates, responsive layouts and editable content.</p></article>
+<article class="service"><h3>Web features</h3><p>JavaScript interactions and form integrations.</p></article>
+<article class="service"><h3>Testing and fixes</h3><p>Investigate layout issues and document changes.</p></article>
+</div></div></section>
+<section class="content" id="contact"><div class="wrap contact">
+<p class="kicker">Contact</p><h2>Discuss a project</h2>
+<p>Available to discuss scoped, part-time web development work.</p>
+<div class="links"><a class="button" href="mailto:mathfonseca2004@gmail.com?subject=Web%20project%20enquiry">Email Matheus</a>
+<a href="https://github.com/Math2034">GitHub</a><a href="https://linkedin.com/in/matheus-ramos-92356a303">LinkedIn</a></div>
+</div></section></main>
+<footer><div class="wrap">Matheus Ramos Fonseca · Perth, Western Australia</div></footer>
+</body></html>
