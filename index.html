@@ -13,23 +13,46 @@
 <meta property="og:url" content="https://math2034.github.io/Ramos-Portfolio/">
 <meta property="og:image" content="https://math2034.github.io/Ramos-Portfolio/photo.jpg">
 </head><body>
+<div class="reading-progress" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to content</a><header><div class="wrap header-row">
 <a class="brand" href="#top"><svg class="brand-mark" viewBox="0 0 114 80" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 68V12H20L38 38 56 12H88L104 27V40L90 51 106 68H90L74 51H68V68H56V34L38 58 20 34V68ZM68 24V41H83L92 35V32L84 24Z"/></svg><span>Matheus Ramos</span></a>
 <nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
 </div></header>
-<main id="main"><section class="hero" id="top"><div class="wrap hero-grid" data-reveal>
-<div><p class="kicker">Web development · Perth</p><h1><span>Matheus</span><span>Ramos Fonseca</span></h1>
-<p class="lede">Junior web developer building WordPress themes, responsive interfaces and small automation tools.</p>
-<div class="actions"><a class="button" href="#work">Explore selected work</a><a href="#contact">Get in touch</a></div></div>
-<figure class="portrait"><img id="photo" src="photo.jpg" alt="Matheus Ramos Fonseca" width="300" height="375"><figcaption>Matheus Ramos · Perth, WA</figcaption></figure>
-</div></section>
+<main id="main"><section class="hero creative-hero" id="top">
+ <div class="wrap creative-grid">
+ <div class="hero-copy">
+ <p class="kicker">WordPress &amp; front-end developer · Perth</p>
+ <h1 aria-label="Matheus Ramos"><span>Matheus</span><span>Ramos</span></h1>
+ <p class="lede">Junior developer building responsive WordPress themes and editable content experiences.</p>
+ <div class="actions"><a class="button" href="#featured">Explore Georges Garden</a><a href="#contact">Get in touch</a></div>
+ </div>
+ <figure class="portrait-stage"><svg class="stage-drawing" viewBox="0 0 400 448" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+ <defs><pattern id="stage-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8395ff" stroke-opacity=".22" stroke-width="1"/></pattern></defs>
+ <rect width="400" height="448" fill="url(#stage-grid)"/>
+ <path d="M-40 355L315 0H400L0 400Z" fill="#2545ff" fill-opacity=".55"/>
+ <path d="M-20 388L368 0M20 448L408 60" stroke="#aebaff" stroke-opacity=".45" stroke-width="1"/>
+ </svg><div class="portrait-window"><img id="photo" src="photo.jpg" alt="Matheus Ramos Fonseca"></div>
+ <figcaption>Matheus Ramos · Perth, WA</figcaption></figure>
+ </div></section>
 <section class="content" id="work"><div class="wrap">
 <div class="section-title"><p class="kicker">Selected work</p><h2>Web and automation projects</h2></div>
 <div class="project-list">
-<article class="case" data-reveal><div><p class="kicker">Academic project · PHP and WordPress</p><h3>Georges Garden Centre</h3></div>
-<div><p>Adapted a garden-centre prototype into an editable WordPress theme with a product post type, category filtering and Contact Form 7 integration. Checked the theme on two local installations.</p>
-<figure class="preview case-preview"><img src="assets/georges-theme.png" alt="Georges Garden Centre theme homepage showing garden imagery and navigation" width="1907" height="880" loading="lazy">
-<figcaption>Georges Garden Centre · Academic theme preview</figcaption></figure></div></article>
+<article class="case featured-case" id="featured" data-reveal>
+ <div class="case-heading"><div><p class="kicker">Featured academic project</p><h3>Georges Garden Centre</h3></div>
+ <div><p>Adapted a garden-centre prototype into a PHP theme with an editable product catalogue. Products are stored as WordPress posts and displayed with category filters and a details dialog.</p>
+ <ul class="tags"><li>WordPress</li><li>PHP</li><li>JavaScript</li><li>CSS</li></ul></div></div>
+ <fieldset class="case-gallery"><legend>Explore the project</legend>
+ <input class="gallery-input" type="radio" name="georges-view" id="case-home" checked><label class="gallery-label" for="case-home">Homepage</label>
+ <input class="gallery-input" type="radio" name="georges-view" id="case-catalogue"><label class="gallery-label" for="case-catalogue">Catalogue</label>
+ <input class="gallery-input" type="radio" name="georges-view" id="case-details"><label class="gallery-label" for="case-details">Product details</label>
+ <div class="gallery-panels"><figure class="gallery-panel panel-home"><img src="assets/georges-theme.png" alt="Georges Garden Centre theme homepage" loading="lazy"><figcaption>Homepage · academic project</figcaption></figure><div class="gallery-panel panel-catalogue flow-card"><h4>Editable catalogue</h4>
+  <ol class="flow-steps"><li>WordPress editor</li><li>Product post type</li><li>Category filters</li></ol>
+  <p>Product content is managed in WordPress and displayed through the theme.</p></div><div class="gallery-panel panel-details flow-card"><h4>Product details</h4>
+  <ol class="flow-steps"><li>Product card</li><li>Details dialog</li><li>Enquiry</li></ol>
+  <p>The theme opens product information in a dialog and connects enquiries to Contact Form 7.</p></div></div>
+ </fieldset>
+ <details><summary>Implementation and testing</summary><p>Registered the product post type, integrated Contact Form 7 for enquiries and documented setup. Checked navigation, product records and the form across two local WordPress installations.</p></details>
+ </article>
 <article class="case" data-reveal><div><p class="kicker">Group academic project · PHP and WordPress</p><h3>Student Success Hub</h3></div>
 <div><p>Contributed to a team theme with editable service guides, a service directory and search. Academic work, not an official TAFE product.</p></div></article>
 <article class="case" data-reveal><div><p class="kicker">HTML · CSS · JavaScript · UX/CRO</p><h3>VOID Event Landing Page</h3></div><div><p>A fictional Perth event concept focused on conversion: countdown logic, ticket tiers, scarcity messaging and responsive presentation. Demonstrates how interface decisions support a user action.</p><div class="project-links"><a href="https://math2034.github.io/VOID/">demo ↗</a><a href="https://github.com/Math2034/VOID">github →</a></div></div></article>
