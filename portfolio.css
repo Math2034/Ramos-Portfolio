@@ -83,3 +83,13 @@ footer { border-top: 1px solid var(--line); padding-block: var(--space-3); color
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* Preserve the portrait framing and use the project screenshot as evidence. */
+.portrait { max-width: 360px; }
+.portrait img { aspect-ratio: 3 / 4; object-fit: cover; object-position: center; }
+.case-preview { margin-top: 16px; max-width: 680px; }
+.case-preview img { aspect-ratio: 1907 / 880; object-fit: contain; }
+.case-preview figcaption { padding: 10px 16px; color: var(--muted); font-size: 14px; }
+@media (prefers-reduced-motion: reduce) {
+  .portrait img, .case-preview img { transform: none !important; }
+}
